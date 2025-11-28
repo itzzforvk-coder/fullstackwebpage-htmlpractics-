@@ -1,0 +1,22 @@
+body{
+    background-color: gray;
+}
+.header{
+    background-color:grey;
+    color: white;
+}
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+.offering{
+    color: white;
+}
+li{
+ color: white;
+ font-size: 20px;
+}
+.table{
+    font-size: 50px;
+}

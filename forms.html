@@ -1,0 +1,142 @@
+<!-- Create a feedback or contact form with all input types. -->
+
+<!-- <fieldset> <CENter><h1> FORMS</h1>  </CENter>
+<form action="">
+
+    <center>
+ <label for=""> Enter your Full Name  </label> 
+<input type="text" name="" id=""> <br><br>
+
+ <label for=""> Enter your Email ID  </label>
+<input type="email" name="" id=""> <br><br>
+
+ <label for=""> Enter your Password  </label>
+<input type="password" name="" id=""> <br><br>
+
+<label for=""> Confirm your Password  </label>
+<input type="password" name="" id=""> <br><br>
+
+<label for=""> Enter your Gender  </label> 
+<input type="radio" name="" id=""> Male <input type="radio" name="" id=""> Female <input type="radio" name="" id=""> Other <br><br>
+
+<label for=""> Enter your D.O.B</label>
+<input type="date" name="" id=""> <br> <br>
+
+<label for=""> Enter your Address : </label> 
+<textarea name="" id=""></textarea>
+
+
+<button> Submit</button>
+
+</center>
+
+</form>
+
+</fieldset>
+
+ -->
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback Form</title>
+  <style>
+    fieldset {
+      width: 50%;
+      margin: auto;
+      padding: 20px;
+      border-radius: 10px;
+      background-color: #f4f4f4;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: teal;
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<fieldset>
+  <legend><h2 >Feedback / Contact Form</h2></legend>
+  
+  <form action="#" method="post">
+
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="fullname" placeholder="Enter your Name" required>
+
+    <label for="email">Email ID:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+
+    <label for="confirm">Confirm Password:</label>
+    <input type="password" id="confirm" name="confirm_password" required>
+
+    <label>Gender:</label>
+    <input type="radio" id="male" name="gender" value="Male">
+    <label for="male" style="display:inline;">Male</label>
+    <input type="radio" id="female" name="gender" value="Female">
+    <label for="female" style="display:inline;">Female</label>
+    <input type="radio" id="other" name="gender" value="Other">
+    <label for="other" style="display:inline;">Other</label>
+
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob">
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone">
+
+    <label for="website">Your Website (if any):</label>
+    <input type="url" id="website" name="website">
+
+    <label for="color">Your Favorite Color:</label>
+    <input type="color" id="color" name="color">
+
+    <label for="range">How satisfied are you? (1-10):</label>
+    <input type="range" id="range" name="satisfaction" min="1" max="10">
+
+    <label for="resume">Upload your Resume:</label>
+    <input type="file" id="resume" name="resume">
+
+    <label for="address">Address:</label>
+    <textarea id="address" placeholder="ADDRESS" name="address" rows="4"></textarea>
+
+    <label for="country">Select your Country:</label>
+    
+    <select id="country" name="country">
+      <option value="">--Select--</option>
+      <option value="India">India</option>
+      <option value="USA">USA</option>
+      <option value="UK">UK</option>
+    </select>
+
+    <label>
+      <input type="checkbox" name="agree"> I agree to the terms and conditions
+    </label>
+
+    <button type="submit">Submit</button>
+  </form>
+</fieldset>
+
+</body>
+</html>
